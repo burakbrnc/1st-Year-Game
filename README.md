@@ -1,6 +1,6 @@
 # First Year Game
 
-This is my first game project, a small tower defense game. I made it in Java during my first year at university, for the CMPE 114 course.
+This was my first game project, a small tower defense game. I made it in Java during my first year at university, for the CMPE 114 course.
 
 Enemy ships follow a path across the map and try to reach the black hole at the end. You place laser towers next to the path to stop them.
 
